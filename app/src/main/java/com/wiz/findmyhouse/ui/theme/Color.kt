@@ -1,4 +1,4 @@
-package com.example.rutify.ui.theme
+package com.wiz.findmyhouse.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

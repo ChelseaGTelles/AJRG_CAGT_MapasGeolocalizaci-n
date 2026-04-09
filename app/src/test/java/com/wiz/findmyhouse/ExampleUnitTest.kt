@@ -1,4 +1,4 @@
-package com.example.rutify
+package com.wiz.findmyhouse
 
 import org.junit.Test
 

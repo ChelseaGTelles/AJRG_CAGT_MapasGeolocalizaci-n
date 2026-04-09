@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Rutify"
+rootProject.name = "FindMyHouse"
 include(":app")
  

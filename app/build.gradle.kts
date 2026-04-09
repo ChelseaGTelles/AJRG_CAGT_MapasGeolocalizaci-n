@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.rutify"
+    namespace = "com.wiz.findmyhouse"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.rutify"
+        applicationId = "com.wiz.findmyhouse"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -38,6 +38,11 @@ android {
 }
 
 dependencies {
+    implementation(libs.osmdroid.android)
+    implementation(libs.play.services.location)
+    implementation(libs.okhttp)
+    implementation(libs.appcompat)
+    implementation(libs.kotlinx.coroutines.android)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
